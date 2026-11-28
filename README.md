@@ -1,7 +1,7 @@
 # Ejecutar
 
 ```bash
-cd libros-api
+cd Libros-api
 npm install
 npm run dev
 ```
